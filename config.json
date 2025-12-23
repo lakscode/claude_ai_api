@@ -1,0 +1,35 @@
+{
+  "model": {
+    "path": "lease_model.joblib",
+    "train_data": "test_data",
+    "mapping": "data_mapping/data_mapping.json",
+    "fields": "data_mapping/data_mapping_fields.json"
+  },
+  "pdf": {
+    "min_length": 30
+  },
+  "openai": {
+    "provider": "azure",
+    "api_key": "",
+    "gpt_model": "gpt-4.1"
+  },
+  "azure": {
+    "endpoint": "",
+    "api_version": "2024-02-15-preview",
+    "models": {
+      "gpt-4.1": {
+        "deployment": "",
+        "description": "GPT-4.1 model"
+      },
+      "gpt-5": {
+        "deployment": "",
+        "description": "GPT-5 model"
+      }
+    }
+  },
+  "mongodb": {
+    "uri": "",
+    "database": "",
+    "collection": "cube_outputs"
+  }
+}

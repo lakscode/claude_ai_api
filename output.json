@@ -1,0 +1,108 @@
+{
+  "pdf_file": "sample_lease.pdf",
+  "total_clauses": 17,
+  "predictions": [
+    {
+      "text": "RESIDENTIAL LEASE AGREEMENT This Lease Agreement is entered into between the Landlord and Tenant.",
+      "type": "Confidential Information",
+      "type_id": "5d51128d18b40d3e38ed435c",
+      "confidence": 0.0919
+    },
+    {
+      "text": "RENT PAYMENT The monthly rent for the premises shall be One Thousand Five Hundred Dollars ($1,500.00), due and payable on the first day of each calendar month. Rent payments must be received by the fifth of each month to avoid late fees. Late payment of rent will incur a penalty of five percent (5%) of the monthly rent amount. Rent may be paid by check, money order, or electronic bank transfer to the Landlord's designated account.",
+      "type": "Renewal",
+      "type_id": "63f37d2c0d2f74adc82f4107",
+      "confidence": 0.0759
+    },
+    {
+      "text": "SECURITY DEPOSIT Tenant shall pay a security deposit of Three Thousand Dollars ($3,000.00) prior to move-in. The security deposit shall be returned within thirty",
+      "type": "Security Deposit",
+      "type_id": "63f37d2c0d2f74adc82f4104",
+      "confidence": 0.0138
+    },
+    {
+      "text": "days of lease termination, less any deductions for unpaid rent or damages beyond normal wear and tear. Landlord may deduct from the security deposit for cleaning, repairs, and any outstanding utility charges. The deposit cannot be applied as last month's rent without written consent.",
+      "type": "Security Deposit",
+      "type_id": "63f37d2c0d2f74adc82f4104",
+      "confidence": 0.0211
+    },
+    {
+      "text": "UTILITIES Tenant is responsible for all utilities including gas, electricity, water, and trash removal. All utility accounts must be transferred to Tenant's name before move-in date. Internet and cable television services are the sole responsibility of the Tenant. Landlord is not liable for any utility service interruptions.",
+      "type": "Utilities",
+      "type_id": "66fa76dc6bf9d16cddb69e49",
+      "confidence": 0.0126
+    },
+    {
+      "text": "MAINTENANCE AND REPAIRS Tenant is responsible for routine maintenance and minor repairs costing under $",
+      "type": "Repairs",
+      "type_id": "64217b1a275caef553ece40b",
+      "confidence": 0.0157
+    },
+    {
+      "text": "Landlord shall maintain all major systems including HVAC, plumbing, electrical, and structural components. Tenant must report any maintenance issues to Landlord within 48 hours of discovery. All repairs must be performed by licensed contractors approved by Landlord. Landlord shall respond to emergency maintenance requests within 24 hours.",
+      "type": "Repairs",
+      "type_id": "64217b1a275caef553ece40b",
+      "confidence": 0.0103
+    },
+    {
+      "text": "PET POLICY No pets are allowed on the premises without prior written consent from the Landlord. A non-refundable pet deposit of $500 is required for each approved pet. Dogs over 50 pounds and exotic animals are not permitted. Tenant must provide proof of pet vaccination and liability insurance. Service animals are permitted as required by law without additional deposit. Pet owners are fully liable for all damages caused by their animals.",
+      "type": "Assignment and Subleasing",
+      "type_id": "63f37d2c0d2f74adc82f4103",
+      "confidence": 0.0535
+    },
+    {
+      "text": "TERMINATION Either party may terminate this lease with sixty",
+      "type": "Confidential Information",
+      "type_id": "5d51128d18b40d3e38ed435c",
+      "confidence": 0.0908
+    },
+    {
+      "text": "days written notice. Early termination by Tenant requires payment of two months rent as a penalty fee. Upon termination, Tenant must return all keys and access devices to the Landlord. This lease shall terminate automatically at the end of the lease term unless renewed in writing. Lease termination notices must be sent via certified mail.",
+      "type": "Renewal",
+      "type_id": "63f37d2c0d2f74adc82f4107",
+      "confidence": 0.0894
+    },
+    {
+      "text": "SUBLETTING Tenant may not sublet or assign the premises without prior written consent from Landlord. Any sublease must be approved in writing and does not release Tenant from obligations under this lease. Short-term rentals including Airbnb are expressly prohibited. Unauthorized subletting constitutes grounds for immediate lease termination.",
+      "type": "Assignment and Subleasing",
+      "type_id": "63f37d2c0d2f74adc82f4103",
+      "confidence": 0.0227
+    },
+    {
+      "text": "INSURANCE Tenant must maintain renter's insurance with minimum liability coverage of $100,",
+      "type": "Insurance",
+      "type_id": "5d51128d18b40d3e38ed4369",
+      "confidence": 0.0192
+    },
+    {
+      "text": "Proof of insurance must be provided to Landlord before move-in and upon each policy renewal. Tenant's insurance policy must name Landlord as additional insured party. Landlord's insurance does not cover Tenant's personal property or liability. Failure to maintain required insurance coverage is grounds for lease termination.",
+      "type": "Insurance",
+      "type_id": "5d51128d18b40d3e38ed4369",
+      "confidence": 0.0154
+    },
+    {
+      "text": "DEFAULT AND REMEDIES Failure to pay rent within ten",
+      "type": "Late Charge",
+      "type_id": "63f37d2c0d2f74adc82f4102",
+      "confidence": 0.0435
+    },
+    {
+      "text": "days of the due date constitutes default under this lease agreement. Upon default, Landlord may pursue all legal remedies including eviction proceedings. Tenant shall have thirty",
+      "type": "Governing Law",
+      "type_id": "5d51128d18b40d3e38ed4366",
+      "confidence": 0.0828
+    },
+    {
+      "text": "days to cure any non-monetary default after receiving written notice. In case of default, Tenant shall be liable for Landlord's reasonable attorney fees and court costs. Repeated violations of lease terms constitute grounds for immediate termination without cure period.",
+      "type": "Confidential Information",
+      "type_id": "5d51128d18b40d3e38ed435c",
+      "confidence": 0.0875
+    },
+    {
+      "text": "GENERAL PROVISIONS This lease agreement shall be governed by the laws of the State. The premises shall be used exclusively for residential purposes only. Landlord reserves the right to enter the premises with 24-hour advance notice for inspections, repairs, or to show the property to prospective tenants. Smoking is prohibited in all indoor areas of the premises. This agreement constitutes the entire understanding between the parties. All modifications must be in writing and signed by both Landlord and Tenant. _______________________ _______________________ Landlord Signature Tenant Signature Date: _______________ Date: _______________",
+      "type": "Governing Law",
+      "type_id": "5d51128d18b40d3e38ed4366",
+      "confidence": 0.0752
+    }
+  ]
+}
